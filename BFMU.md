@@ -1,6 +1,6 @@
 # What is BFMU?
 
-The BFMU (Bullfrog Multibyte <-> Unicode) file format is used in order to convert the game's strings to their correct character encoding.
+The BFMU (**B**ull**f**rog **M**ultibyte <-> **U**nicode) file format is used in order to convert the game's strings to their correct character encoding.
 In each BFST file, the multi-byte encoding is used; in-game, Unicode encoding is used.  Therefore, there must be some way of converting from multi-byte to Unicode, and vice-versa: this is where BFMU comes in.
 
 There are typically two BFMU files in each Theme Park World installation:
