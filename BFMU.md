@@ -16,5 +16,5 @@ The offset of each of these characters is then specified within a BFST file, so 
 * 2 bytes: Likely specifies the character encoding - 0x00 in MBtoUni.dat, 0x09 in UnitoMB.dat
 * 2 bytes: Character count
 
-## For each character:
+## For each character
 * 2 bytes - The character itself in either Unicode or multibyte form
