@@ -1,5 +1,5 @@
 # What is SAM?
-SAM is a plain-text format that specifies various options for within the game.  These files can be found both within archives and within the base directories for Theme Park World.  SAM likely stands for "Settings and Modifiers" due to the typical contents of each SAM file.
+SAM (**S**ettings **a**nd **M**odifiers) is a plain-text format that specifies various options for within the game.  These files can be found both within archives and within the base directories for Theme Park World.  
 
 A typical SAM file may look like this:
 ```# Sell 30 Drinks in 60 days
