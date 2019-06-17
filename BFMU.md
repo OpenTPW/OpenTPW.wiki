@@ -13,8 +13,8 @@ The offset of each of these characters is then specified within a BFST file, so 
 # File Format
 
 The file format itself is extremely simple:
-* 4 bytes: Magic number - "BFMU".
-* 2 bytes: Likely specifies the character encoding - 0x00 in MBtoUni.dat, 0x09 in UnitoMB.dat.
-* 2 bytes: Character count.
+* 4 bytes: Magic number - "BFMU"
+* 2 bytes: Likely specifies the character encoding - 0x00 in MBtoUni.dat, 0x09 in UnitoMB.dat
+* 2 bytes: Character count
 * For each character:
-  * 2 bytes - The character itself in either Unicode or multibyte form.
+  * 2 bytes - The character itself in either Unicode or multibyte form
