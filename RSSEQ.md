@@ -35,6 +35,6 @@ RSE is a file that encompasses compiled bytecode, the contents of which are deci
     * End in 0010 (String)
     * Or, otherwise, be a literal.
 
-## String / variable table
+### String / variable table
 * 4 bytes: String length
 * n bytes: Null-terminated string of characters
