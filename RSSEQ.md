@@ -2,7 +2,7 @@
 
 The RSSEQ (**R**ide / **S**ideshow **Seq**uence) format consists of two different types of file: RSE, and RSS.  It is used in order to give rides and sideshows their appropriate functionality, and includes audio, animation, and ride functions.
 
-## RSS
+# RSS
 RSS is a source file that is used in order to define a ride's behaviour before it is compiled into an RSE file.  These files use assembly-styled syntax; for example:
 ```asm
 ; *** Gate Closes ***
@@ -16,24 +16,24 @@ RSS is a source file that is used in order to define a ride's behaviour before i
 	BRANCH		loop
 ```
 
-## RSE
+# RSE
 RSE is a file that encompasses compiled bytecode, the contents of which are decided by the appropriate RSS file.  These files follow a simple layout:
 
-# File Format
-## Header
+## File Format
+### Header
 * 5 bytes: Magic number - "RSSEQ"
 * 3 bytes: ???
 * 24 bytes: Unknown
 * 16 bytes: Padding - "Pad Pad Pad Pad"
 
-## Body
+### Body
 * 4 bytes: Instruction count
 * n bytes: Instructions
- * Always in little endian.
- * Every 4 bytes will either:
-  * End in 0080 (Opcode)
-  * End in 0010 (String)
-  * Or, otherwise, be a literal.
+  * Always in little endian.
+  * Every 4 bytes will either:
+    * End in 0080 (Opcode)
+    * End in 0010 (String)
+    * Or, otherwise, be a literal.
 
 ## String / variable table
 * 4 bytes: String length
