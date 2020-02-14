@@ -41,6 +41,7 @@ RSE is a file that encompasses compiled bytecode, the contents of which are deci
 Instructions are written in little endian, and take the following form:
 -   4 bytes: Operand
 -   n bytes: Opcodes
+
 Instructions can have as many opcodes as necessary (and can also have none at all), however most instructions only require 1 to 3 opcodes.
 
 Opcodes and operands follow a specific format:
