@@ -30,12 +30,7 @@ RSE is a file that encompasses compiled bytecode, the contents of which are deci
 
 ### Body
 -   4 bytes: Instruction count
--   n bytes: Instructions
-    -   Always in little endian.
-    -   Every 4 bytes will either:
-        -   End in 0080 (Opcode)
-        -   End in 0010 (String)
-        -   Or, otherwise, be a literal.
+-   n bytes: [Instructions](#instructions)
 
 #### Instructions
 Instructions are written in little endian, and take the following form:
