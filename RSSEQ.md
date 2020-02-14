@@ -17,24 +17,46 @@ RSS is a source file that is used in order to define a ride's behaviour before i
 ```
 
 # RSE
-RSE is a file that encompasses compiled bytecode, the contents of which are decided by the appropriate RSS file.  These files follow a simple layout:
+
+RSE is a file that encompasses compiled bytecode, the contents of which are decided by the appropriate RSS file. These files follow a simple layout:
 
 ## File Format
+
 ### Header
-* 5 bytes: Magic number - "RSSEQ"
-* 3 bytes: ???
-* 24 bytes: Unknown
-* 16 bytes: Padding - "Pad Pad Pad Pad"
+-   5 bytes: Magic number - "RSSEQ"
+-   3 bytes: ???
+-   24 bytes: Unknown
+-   16 bytes: Padding - "Pad Pad Pad Pad"
 
 ### Body
-* 4 bytes: Instruction count
-* n bytes: Instructions
-  * Always in little endian.
-  * Every 4 bytes will either:
-    * End in 0080 (Opcode)
-    * End in 0010 (String)
-    * Or, otherwise, be a literal.
+-   4 bytes: Instruction count
+-   n bytes: Instructions
+    -   Always in little endian.
+    -   Every 4 bytes will either:
+        -   End in 0080 (Opcode)
+        -   End in 0010 (String)
+        -   Or, otherwise, be a literal.
+
+#### Instructions
+Instructions are written in little endian, and take the following form:
+-   4 bytes: Operand
+-   n bytes: Opcodes
+Instructions can have as many opcodes as necessary (and can also have none at all), however most instructions only require 1 to 3 opcodes.
+
+Opcodes and operands follow a specific format:
+- 2 bytes: Value
+- 2 bytes: Flags
+
+Flags are currently as follows:
+- `00 00` - Literal value
+- `00 10` - String (see [String / variable table](#string--variable-table))
+- `00 20` - Branch / subroutine
+- `00 40` - Variable name (see [String / variable table](#string--variable-table))
+- `00 80` - Opcode
 
 ### String / variable table
-* 4 bytes: String length
-* n bytes: Null-terminated string of characters
+At the end of the file, a list of strings and variables used within instructions is inserted. Strings are added in order for string literals to be usable within a ride sequence; variables were likely included for debugging purposes, however they have little to no use while in-game.
+
+The format of the string table is as follows:
+- 4 bytes: String length
+- n bytes: Null-terminated string of characters
