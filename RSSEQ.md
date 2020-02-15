@@ -23,19 +23,23 @@ RSE is a file that encompasses compiled bytecode, the contents of which are deci
 ## File Format
 
 ### Header
--   5 bytes: Magic number - "RSSEQ"
--   3 bytes: ???
--   24 bytes: Unknown
--   16 bytes: Padding - "Pad Pad Pad Pad"
+- 8 bytes: Magic number - `RSSEQ   ` (`52 53 53 45 51 0F 01 00`)
+- 4 bytes: variable count (see [String / variable table](#string--variable-table))
+- 4 bytes: stack size
+- 4 bytes: unknown
+- 4 bytes: unknown
+- 4 bytes: bounce size
+- 4 bytes: walk size
+- 16 bytes: Padding - `Pad Pad Pad Pad`
 
 ### Body
--   4 bytes: Instruction count
--   n bytes: [Instructions](#instructions)
+- 4 bytes: Instruction count
+- n bytes: [Instructions](#instructions)
 
 #### Instructions
 Instructions are written in little endian, and take the following form:
--   4 bytes: Operand
--   n bytes: Opcodes
+- 4 bytes: Operand
+- n bytes: Opcodes
 
 Instructions can have as many opcodes as necessary (and can also have none at all), however most instructions only require 1 to 3 opcodes.
 
