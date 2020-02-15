@@ -16,6 +16,14 @@ RSS is a source file that is used in order to define a ride's behaviour before i
 	BRANCH		loop
 ```
 
+## Preprocessor Directives
+The following preprocessor directives are known:
+- `#setstack` - the ride's stack size
+- `#setlimbo` - the ride's limbo size
+- `#setbounce` - the ride's bounce size
+- `#setwalk` - the number of people that can walk around at any given time
+- `#include` - includes macros / definitions from external C / C++ header files.
+
 # RSE
 
 RSE is a file that encompasses compiled bytecode, the contents of which are decided by the appropriate RSS file. These files follow a simple layout:
@@ -25,12 +33,12 @@ RSE is a file that encompasses compiled bytecode, the contents of which are deci
 ### Header
 - 8 bytes: Magic number - `RSSEQ   ` (`52 53 53 45 51 0F 01 00`)
 - 4 bytes: variable count (see [String / variable table](#string--variable-table))
-- 4 bytes: stack size
-- 4 bytes: unknown
-- 4 bytes: unknown
-- 4 bytes: bounce size
-- 4 bytes: walk size
-- 16 bytes: Padding - `Pad Pad Pad Pad`
+- 4 bytes: stack size (defined by [`#setstack`](#preprocessor-directives))
+- 4 bytes: unknown - always `50` (`0x32`)
+- 4 bytes: limbo size (defined by [`#setlimbo`](#preprocessor-directives))
+- 4 bytes: bounce size (defined by [`#setbounce`](#preprocessor-directives))
+- 4 bytes: walk size (defined by [`#setwalk`](#preprocessor-directives))
+- 16 bytes: Padding - `Pad Pad Pad Pad ` (includes a trailing space)
 
 ### Body
 - 4 bytes: Instruction count
