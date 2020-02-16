@@ -34,7 +34,7 @@ RSE is a file that encompasses compiled bytecode, the contents of which are deci
 - 8 bytes: Magic number - `RSSEQ   ` (`52 53 53 45 51 0F 01 00`)
 - 4 bytes: variable count (see [String / variable table](#string--variable-table))
 - 4 bytes: stack size (defined by [`#setstack`](#preprocessor-directives))
-- 4 bytes: unknown - always `50` (`0x32`)
+- 4 bytes: time slice - almost always `50` (`0x32`), preprocessor directive is unknown
 - 4 bytes: limbo size (defined by [`#setlimbo`](#preprocessor-directives))
 - 4 bytes: bounce size (defined by [`#setbounce`](#preprocessor-directives))
 - 4 bytes: walk size (defined by [`#setwalk`](#preprocessor-directives))
