@@ -68,3 +68,5 @@ At the end of the file, a list of strings and variables used within instructions
 The format of the string table is as follows:
 - 4 bytes: String length
 - n bytes: Null-terminated string of characters
+
+The first entry within this table will typically contain a list of null-terminated strings, one after another, that are used within the file (if any).  The remaining entries will simply be variable names.
