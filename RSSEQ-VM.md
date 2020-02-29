@@ -1,5 +1,3 @@
-# RSSEQ VM
-
 Theme Park World uses a stack-based VM in order to give rides and sideshows their functionality. This VM reads from the [RSSEQ](https://github.com/xezno/OpenTPW/wiki/RSSEQ) format, and includes over 100 instructions.
 
 ## Common Variables
