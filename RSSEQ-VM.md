@@ -8,7 +8,7 @@ The following variables are part of a "common variable set" that must be contain
 - `VAR_LETMEOFF` (1) - First ID of visitor wishing to leave
 - `VAR_CAPACITY` (2) - How many visitors can use the ride at once
 - `VAR_DURATION` (3) - The time for the ride to run for
-- `VAR_BREAKSTAT` (4) - Unknown, likely the percentage "wear" of the ride
+- `VAR_BREAKSTAT` (4) - Whether the ride is broken (1) or not (0)
 - `VAR_ONRIDE` (5) - The number of visitors on the ride
 - `VAR_RIDECLOSED` (6) - Is the ride closed? (0/1)
 - `VAR_BROKEN` (7) - Is the ride broken? (0/1)
