@@ -1,2 +1,2 @@
-# World Compressed Texture?
+# Texture
 TODO
