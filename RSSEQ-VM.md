@@ -15,7 +15,7 @@ The following variables are part of a "common variable set" that must be contain
 - `VAR_WORN` (8) - How worn is the ride?
 - `VAR_RUNNING` (9) - Is the ride running? (0/1)
 - `VAR_PAD` (10) - Unused
-- `VAR_PARAM` (11) - Unknown, only seems to be used within sideshows
+- `VAR_PARAM` (11) - Sideshows: Determine whether the current visitor will win (1) or lose (0)
 
 ## Flags
 
