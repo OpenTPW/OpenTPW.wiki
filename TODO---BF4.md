@@ -1,2 +1,2 @@
-# Bullfrog Font File Format
+# Bullfrog Font File
 TODO
