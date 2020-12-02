@@ -622,17 +622,17 @@ None
 
 ### TOUR
 
-`TOUR <id> <value>` - Set tour ride properties, and set flags where appropriate.
+`TOUR <command> <params>` - Call a tour ride command (with parameter if applicable)
 
 #### Operands
 
-`<id>` - The ID of the property being set
+`<command>` - The command to use
 
-`<value>` - The value to assign to the property
+`<params>` - The parameter(s) to give to the command
 
 ##### IDs
 
-- `1`: Style of ride
+- `1`: Set style of ride
 
 - `4`: Let off visitor
 
@@ -640,9 +640,13 @@ None
 
 - `5`: Number of cars
 
-- `8`: Time to fly for (in milliseconds)
+- `6`: Unused ("Unknown tour ride command")
 
-- `9`: Ride wear status
+- `7`: Unused ("Unknown tour ride command")
+
+- `8`: Set time to fly for (in milliseconds)
+
+- `9`: Set ride wear status
   
   - `1`: Ok
   
@@ -652,19 +656,19 @@ None
   
   - `4`: Condemned
 
-- `10`: Is a car in the station? (sets flags)
+- `10`: Check if there is a car in the station (sets flags)
 
-- `11`: Launch / start flight
+- `11`: Activate launch / start flight
 
-- `12`: Runway type of approach? (0/1)
+- `12`: Set whether ride uses runway type of approach (0/1)
 
-- `14`: Ride is open? (0/1)
+- `14`: Set whether ride is open (0/1)
 
-- `15`: Is there a broken car in the station? (sets flags)
+- `15`: Check if there is a broken car in the station (sets flags)
 
-- `16`: Is the ride running? (0/1)
+- `16`: Set whether the ride is running (0/1)
 
-- `17`: Size of car (1024 == 1)
+- `17`: Set size of car (1024 == 1)
 
 ---
 
