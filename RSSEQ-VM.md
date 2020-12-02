@@ -674,39 +674,39 @@ None
 
 ### BUMP
 
-`BUMP <id> <value>` - Set bumper ride properties, and set flags where appropriate.
+`BUMP <command> <params>` - Set bumper ride properties, and set flags where appropriate.
 
 #### Operands
 
-`<id>` - The ID of the property being set
+`<command>` - The ID of the property being set
 
-`<value>` - The value to assign to the property
+`<params>` - The value to assign to the property
 
 ##### IDs
 
-- `BUMP_LAUNCHCAR` - Launch car
+- `1` (`BUMP_PEEPON`): Add visitor to ride
 
-- `BUMP_HALTRIDE` - Eject all visitors from the ride (0/1)
+- `2` (`BUMP_PEEPOFF`): Get visitor from ride
 
-- `BUMP_PEEPOFF` - Let off visitor
+- `3` (`BUMP_STARTRACE`): Start the race
 
-- `BUMP_STARTRACE` - Start the race
+- `4` (`BUMP_LAUNCHCAR`): Launch car
 
-- `BUMP_OPENRIDE` - Is the ride open? (0/1)
+- `5` (`BUMP_ISTRACKVALID`): Get whether the track is valid (sets flags)
 
-- `BUMP_PEEPON` - Let on visitor
+- `6` (`BUMP_CLOSERIDE`): Close the ride
 
-- `BUMP_ISTRACKVALID` - Is the track valid? (0/1)
+- `7` (`BUMP_OPENRIDE`): Open the ride
 
-- `BUMP_SETBROKEN` - Is the ride broken? (0/1)
+- `8` (`BUMP_SETBROKEN`): Set whether the ride is broken (0/1)
 
-- `BUMP_CLOSERIDE` - Close the ride
+- `10` (`BUMP_HALTRIDE`): Eject all visitors from the ride
 
-- `BUMP_CARSONRIDE` - Are there cars on the ride? (0/1)
+- `11` (`BUMP_CARSONRIDE`): Get whether there are cars on the ride (0/1)
 
-- `BUMP_SETLAPS` - Set the number of laps
+- `14` (`BUMP_SETLAPS`): Set the number of laps
 
-- `BUMP_WATERCLOSED` - Unknown
+- `17` (`BUMP_WATERCLOSED`): Set whether water is flowing (0 - flowing / 1 - not flowing)
 
 ---
 
