@@ -630,7 +630,7 @@ None
 
 `<params>` - The parameter(s) to give to the command
 
-##### IDs
+##### Commands
 
 - `1`: Set style of ride
 
@@ -682,7 +682,7 @@ None
 
 `<params>` - The value to assign to the property
 
-##### IDs
+##### Commands
 
 - `1` (`BUMP_PEEPON`): Add visitor to ride
 
@@ -700,11 +700,21 @@ None
 
 - `8` (`BUMP_SETBROKEN`): Set whether the ride is broken (0/1)
 
+- `9` (Unnamed?): Set whether the ride is worn or not
+
 - `10` (`BUMP_HALTRIDE`): Eject all visitors from the ride
 
 - `11` (`BUMP_CARSONRIDE`): Get whether there are cars on the ride (0/1)
 
+- `12`: Unknown
+
+- `13`: Unknown
+
 - `14` (`BUMP_SETLAPS`): Set the number of laps
+
+- `15`: Unused ("Unknown bumper ride command")
+
+- `16`: Unknown
 
 - `17` (`BUMP_WATERCLOSED`): Set whether water is flowing (0 - flowing / 1 - not flowing)
 
