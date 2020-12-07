@@ -1,6 +1,6 @@
 # What is BF4?
 
-The **B**ull**F**rog **F**ont **F**ile **F**ormat is used in order to store various fonts and font information.
+The **B**ull**f**rog **F**ont **F**ile **F**ormat is used in order to store various fonts and font information.
 
 # File Format
 
