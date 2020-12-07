@@ -1,6 +1,6 @@
-# What is RSSEQ?
+# What is RSSE?
 
-The RSSEQ (**R**ide / **S**ideshow **Seq**uence) format consists of two different types of file: RSE, and RSS.  It is used in order to give rides and sideshows their appropriate functionality, and includes audio, animation, and ride functions.
+The RSSE (**R**ide / **S**ideshow **S**cript **E**ngine) format consists of two different types of file: RSE, and RSS.  It is used in order to give rides and sideshows their appropriate functionality, and includes audio, animation, and ride functions.
 
 # RSS
 RSS is a source file that is used in order to define a ride's behaviour before it is compiled into an RSE file.  These files use assembly-styled syntax; for example:
