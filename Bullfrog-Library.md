@@ -1,74 +1,74 @@
 Known file tree:
 
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Graphics\\Colour Conversion\\PalToMaskConverter.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Graphics\\Colour Conversion\\TbRaConvert.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Graphics\\Colour Conversion\\TrueTo16Converter.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Graphics\\Draw\\Draw.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Graphics\\Draw\\LegacyCode\\LbDraw.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Graphics\\Draw\\LegacyCode\\LbPal.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Graphics\\Draw\\LegacyCode\\LbSprCol.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Graphics\\Draw\\LegacyCode\\LbSprStd.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Graphics\\Draw\\LegacyCode\\LbSprite.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Graphics\\Draw\\LegacyCode\\LbText.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Graphics\\Image Loaders\\TbPNGLoader.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Graphics\\TbRenderArea.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Input\\LbInput.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbDISystemKeyboard.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbDISystemMouse.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbDeviceEventPump.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbDirectInputDevice.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbInputAsynchronousPointer.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbInputKeyboardStateHandler.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbInputLegacyPacketHandler.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbInputModifierFilter.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbInputMouseFilter.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbInputPointerSurface.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbInputSpritePointerCreator.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbInputSystem.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbInputUserPacketHandler.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Maths\\LbMaths.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Maths\\LbRect.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Maths\\TbRect.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Memory\\LbMem.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Miscellaneous\\Debug\\LbDebug.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Miscellaneous\\Lists\\LbLists.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Miscellaneous\\System Info\\TbSystemInfo.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Miscellaneous\\Time and Date\\LbTime.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Miscellaneous\\Time and Date\\TbTimeStamp.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Multi Threaded\\TbCriticalSection.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Multi Threaded\\WinSema.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Registry Key\\TbRegistry.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Strings\\TbDynamicString.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Strings\\TbStaticString.cpp`
-- `C:\\park2000\\source\\Bull_lib\\Dev\\Library85\\Source\\Strings\\TbStringMatch.cpp`
-- `c:\\park2000\\source\\bull_lib\\dev\\library85\\source\\compression\\huffman.cpp`
-- `c:\\park2000\\source\\bull_lib\\dev\\library85\\source\\compression\\zlib.cpp`
-- `c:\\park2000\\source\\bull_lib\\dev\\library85\\source\\direct draw\\screen\\lbscreen.cpp`
-- `c:\\park2000\\source\\bull_lib\\dev\\library85\\source\\direct draw\\screen\\winscrn.cpp`
-- `c:\\park2000\\source\\bull_lib\\dev\\library85\\source\\direct draw\\surface\\lbsurface.cpp`
-- `c:\\park2000\\source\\bull_lib\\dev\\library85\\source\\direct draw\\surface\\tbsurface.cpp`
-- `c:\\park2000\\source\\bull_lib\\dev\\library85\\source\\direct draw\\surface\\winsurf.cpp`
-- `c:\\park2000\\source\\bull_lib\\dev\\library85\\source\\files\\_tbdiscaccess.cpp`
-- `c:\\park2000\\source\\bull_lib\\dev\\library85\\source\\files\\_tbdiscaccess.h`
-- `c:\\park2000\\source\\bull_lib\\dev\\library85\\source\\files\\_tbfilestorageaccess.cpp`
-- `c:\\park2000\\source\\bull_lib\\dev\\library85\\source\\files\\_tbmemfileaccess.cpp`
-- `c:\\park2000\\source\\bull_lib\\dev\\library85\\source\\files\\_tbmultimediadiscaccess.cpp`
-- `c:\\park2000\\source\\bull_lib\\dev\\library85\\source\\files\\_tbmultimediadiscaccess.h`
-- `c:\\park2000\\source\\bull_lib\\dev\\library85\\source\\files\\_tbquickposaccess.cpp`
-- `c:\\park2000\\source\\bull_lib\\dev\\library85\\source\\files\\_tbrefpackfileaccess.cpp`
-- `c:\\park2000\\source\\bull_lib\\dev\\library85\\source\\files\\_tbwadfileaccess.cpp`
-- `c:\\park2000\\source\\bull_lib\\dev\\library85\\source\\files\\_tbwadstorageaccess.cpp`
-- `c:\\park2000\\source\\bull_lib\\dev\\library85\\source\\files\\_tbzlibfileaccess.cpp`
-- `c:\\park2000\\source\\bull_lib\\dev\\library85\\source\\files\\legacycode\\lbfile.cpp`
-- `c:\\park2000\\source\\bull_lib\\dev\\library85\\source\\files\\legacycode\\winfile.cpp`
-- `c:\\park2000\\source\\bull_lib\\dev\\library85\\source\\files\\tbaccessitem.cpp`
-- `c:\\park2000\\source\\bull_lib\\dev\\library85\\source\\files\\tbmemfile.cpp`
-- `c:\\park2000\\source\\bull_lib\\dev\\library85\\source\\files\\tbwadfile.cpp`
-- `c:\\park2000\\source\\bull_lib\\dev\\library85\\source\\graphics\\colour conversion\\converter.cpp`
-- `c:\\park2000\\source\\bull_lib\\dev\\library85\\source\\graphics\\draw\\text.cpp`
-- `c:\\park2000\\source\\bull_lib\\inc\\lbcolour.h`
-- `c:\\park2000\\source\\bull_lib\\inc\\lbdraw.h`
-- `c:\\park2000\\source\\bull_lib\\inc\\lbfile.h`
-- `c:\\park2000\\source\\bull_lib\\inc\\tbcomsmartptr.h`
-- `c:\\park2000\\source\\bull_lib\\inc\\tbrefreleasesmartptr.h`
-- `c:\\park2000\\source\\bull_lib\\inc\\tbtlist.h`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Graphics\\Colour Conversion\\PalToMaskConverter.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Graphics\\Colour Conversion\\TbRaConvert.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Graphics\\Colour Conversion\\TrueTo16Converter.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Graphics\\Draw\\Draw.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Graphics\\Draw\\LegacyCode\\LbDraw.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Graphics\\Draw\\LegacyCode\\LbPal.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Graphics\\Draw\\LegacyCode\\LbSprCol.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Graphics\\Draw\\LegacyCode\\LbSprStd.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Graphics\\Draw\\LegacyCode\\LbSprite.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Graphics\\Draw\\LegacyCode\\LbText.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Graphics\\Image Loaders\\TbPNGLoader.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Graphics\\TbRenderArea.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Input\\LbInput.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbDISystemKeyboard.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbDISystemMouse.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbDeviceEventPump.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbDirectInputDevice.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbInputAsynchronousPointer.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbInputKeyboardStateHandler.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbInputLegacyPacketHandler.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbInputModifierFilter.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbInputMouseFilter.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbInputPointerSurface.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbInputSpritePointerCreator.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbInputSystem.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Input\\TbInputUserPacketHandler.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Maths\\LbMaths.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Maths\\LbRect.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Maths\\TbRect.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Memory\\LbMem.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Miscellaneous\\Debug\\LbDebug.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Miscellaneous\\Lists\\LbLists.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Miscellaneous\\System Info\\TbSystemInfo.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Miscellaneous\\Time and Date\\LbTime.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Miscellaneous\\Time and Date\\TbTimeStamp.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Multi Threaded\\TbCriticalSection.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Multi Threaded\\WinSema.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Registry Key\\TbRegistry.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Strings\\TbDynamicString.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Strings\\TbStaticString.cpp`
+- `\\Bull_lib\\Dev\\Library85\\Source\\Strings\\TbStringMatch.cpp`
+- `\\bull_lib\\dev\\library85\\source\\compression\\huffman.cpp`
+- `\\bull_lib\\dev\\library85\\source\\compression\\zlib.cpp`
+- `\\bull_lib\\dev\\library85\\source\\direct draw\\screen\\lbscreen.cpp`
+- `\\bull_lib\\dev\\library85\\source\\direct draw\\screen\\winscrn.cpp`
+- `\\bull_lib\\dev\\library85\\source\\direct draw\\surface\\lbsurface.cpp`
+- `\\bull_lib\\dev\\library85\\source\\direct draw\\surface\\tbsurface.cpp`
+- `\\bull_lib\\dev\\library85\\source\\direct draw\\surface\\winsurf.cpp`
+- `\\bull_lib\\dev\\library85\\source\\files\\_tbdiscaccess.cpp`
+- `\\bull_lib\\dev\\library85\\source\\files\\_tbdiscaccess.h`
+- `\\bull_lib\\dev\\library85\\source\\files\\_tbfilestorageaccess.cpp`
+- `\\bull_lib\\dev\\library85\\source\\files\\_tbmemfileaccess.cpp`
+- `\\bull_lib\\dev\\library85\\source\\files\\_tbmultimediadiscaccess.cpp`
+- `\\bull_lib\\dev\\library85\\source\\files\\_tbmultimediadiscaccess.h`
+- `\\bull_lib\\dev\\library85\\source\\files\\_tbquickposaccess.cpp`
+- `\\bull_lib\\dev\\library85\\source\\files\\_tbrefpackfileaccess.cpp`
+- `\\bull_lib\\dev\\library85\\source\\files\\_tbwadfileaccess.cpp`
+- `\\bull_lib\\dev\\library85\\source\\files\\_tbwadstorageaccess.cpp`
+- `\\bull_lib\\dev\\library85\\source\\files\\_tbzlibfileaccess.cpp`
+- `\\bull_lib\\dev\\library85\\source\\files\\legacycode\\lbfile.cpp`
+- `\\bull_lib\\dev\\library85\\source\\files\\legacycode\\winfile.cpp`
+- `\\bull_lib\\dev\\library85\\source\\files\\tbaccessitem.cpp`
+- `\\bull_lib\\dev\\library85\\source\\files\\tbmemfile.cpp`
+- `\\bull_lib\\dev\\library85\\source\\files\\tbwadfile.cpp`
+- `\\bull_lib\\dev\\library85\\source\\graphics\\colour conversion\\converter.cpp`
+- `\\bull_lib\\dev\\library85\\source\\graphics\\draw\\text.cpp`
+- `\\bull_lib\\inc\\lbcolour.h`
+- `\\bull_lib\\inc\\lbdraw.h`
+- `\\bull_lib\\inc\\lbfile.h`
+- `\\bull_lib\\inc\\tbcomsmartptr.h`
+- `\\bull_lib\\inc\\tbrefreleasesmartptr.h`
+- `\\bull_lib\\inc\\tbtlist.h`
