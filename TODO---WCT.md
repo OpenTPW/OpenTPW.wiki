@@ -2,19 +2,19 @@
 TODO
 
 ## Header
-1 byte - Compression type: 0x12: zlib, 0x13: lzss
-1 byte - version
-1 byte - bit count
-1 byte - unknown
-2 bytes - width
-2 bytes - height
-2 bytes - Y channel quantization scale
-2 bytes - Cb channel quantization scale
-2 bytes - Cr channel quantization scale
-2 bytes - A channel quantization scale
-4 bytes - block 0 size
-4 bytes - block 1 size
-4 bytes - unknown
+- 1 byte - Compression type: 0x12: zlib, 0x13: lzss
+- 1 byte - version
+- 1 byte - bit count
+- 1 byte - unknown
+- 2 bytes - width
+- 2 bytes - height
+- 2 bytes - Y channel quantization scale
+- 2 bytes - Cb channel quantization scale
+- 2 bytes - Cr channel quantization scale
+- 2 bytes - A channel quantization scale
+- 4 bytes - block 0 size
+- 4 bytes - block 1 size
+- 4 bytes - unknown
 
 ## Decoding Image
 
