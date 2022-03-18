@@ -1,3 +1,5 @@
+## Docs have moved to https://opentpw.gu3.me/formats/
+
 <details>
   <summary>File Formats</summary>
 
